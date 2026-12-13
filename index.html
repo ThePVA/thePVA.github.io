@@ -326,7 +326,7 @@
     <!-- Footer -->
     <footer class="bg-black small text-center text-white-50">
       <div class="container">
-        Copyright &copy; The PVA 2018
+        Copyright &copy; The PVA <span class="js-year">2026</span>
       </div>
     </footer>
 
@@ -340,6 +340,7 @@
     <!-- Custom scripts for this template -->
     <script src="js/grayscale.min.js"></script>
 
-  </body>
+  <script>document.querySelectorAll('.js-year').forEach(function(e){e.textContent=new Date().getFullYear()})</script>
+</body>
 
 </html>
